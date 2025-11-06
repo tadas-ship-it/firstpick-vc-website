@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FirstPick VC</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="logo">FIRSTPICK</div>
+        <div class="nav-links">
+            <a href="#about">ABOUT</a>
+            <a href="#portfolio">PORTFOLIO</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-left">
+            <div class="geometric-shape">
+                <svg viewBox="0 0 200 200">
+                    <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" stroke-width="2"/>
+                    <rect x="60" y="60" width="80" height="80" fill="none" stroke="currentColor" stroke-width="2"/>
+                    <line x1="60" y1="80" x2="140" y2="80" stroke="currentColor" stroke-width="2"/>
+                    <line x1="60" y1="100" x2="140" y2="100" stroke="currentColor" stroke-width="2"/>
+                    <line x1="60" y1="120" x2="140" y2="120" stroke="currentColor" stroke-width="2"/>
+                    <line x1="80" y1="60" x2="80" y2="140" stroke="currentColor" stroke-width="2"/>
+                    <line x1="100" y1="60" x2="100" y2="140" stroke="currentColor" stroke-width="2"/>
+                    <line x1="120" y1="60" x2="120" y2="140" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </div>
+        </div>
+        <div class="hero-right">
+            <h1>
+                <span>BUILDING</span>
+                <span>THE FUTURE</span>
+                <span class="highlight">OF BALTIC</span>
+                <span class="highlight">STARTUPS</span>
+            </h1>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-value">€50K-250K</div>
+                    <div class="stat-label">INVESTMENT</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">41</div>
+                    <div class="stat-label">COMPANIES</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">&lt;7 DAYS</div>
+                    <div class="stat-label">RESPONSE</div>
+                </div>
+            </div>
+            <button class="btn-primary">APPLY NOW</button>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-item">
+            <div class="icon">⚡</div>
+            <h3>RAPID RESPONSE</h3>
+            <p>Honest feedback in days</p>
+        </div>
+        <div class="about-item">
+            <div class="icon">🤝</div>
+            <h3>HANDS-ON SUPPORT</h3>
+            <p>Active partnership beyond capital</p>
+        </div>
+        <div class="about-item">
+            <div class="icon">🚀</div>
+            <h3>100+ FOUNDERS</h3>
+            <p>Experience across the Baltics</p>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <h2>PORTFOLIO</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-card">
+                <div class="card-pattern pattern-1"></div>
+                <h3>FINTECH</h3>
+            </div>
+            <div class="portfolio-card">
+                <div class="card-pattern pattern-2"></div>
+                <h3>SAAS</h3>
+            </div>
+            <div class="portfolio-card">
+                <div class="card-pattern pattern-3"></div>
+                <h3>DEEPTECH</h3>
+            </div>
+            <div class="portfolio-card">
+                <div class="card-pattern pattern-4"></div>
+                <h3>MARKETPLACE</h3>
+            </div>
+            <div class="portfolio-card">
+                <div class="card-pattern pattern-5"></div>
+                <h3>AI/ML</h3>
+            </div>
+            <div class="portfolio-card">
+                <div class="card-pattern pattern-6"></div>
+                <h3>GREENTECH</h3>
+            </div>
+        </div>
+        <p class="portfolio-count">41 COMPANIES</p>
+    </section>
+
+    <section class="deal">
+        <div class="deal-left">
+            <svg viewBox="0 0 200 200">
+                <path d="M 100 20 L 180 100 L 100 180 L 20 100 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+                <circle cx="100" cy="100" r="50" fill="none" stroke="currentColor" stroke-width="2"/>
+            </svg>
+        </div>
+        <div class="deal-right">
+            <h2>THE DEAL</h2>
+            <div class="deal-details">
+                <div class="deal-item">
+                    <span>TICKET SIZE</span>
+                    <span>€50K–€250K</span>
+                </div>
+                <div class="deal-item">
+                    <span>STAGE</span>
+                    <span>PRE-SEED & SEED</span>
+                </div>
+                <div class="deal-item">
+                    <span>REGION</span>
+                    <span>BALTIC</span>
+                </div>
+                <div class="deal-item">
+                    <span>GRANTS</span>
+                    <span>EQUITY-FREE</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>LET'S BUILD TOGETHER</h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div>
+                    <p class="label">EMAIL</p>
+                    <p class="value">hello@firstpick.vc</p>
+                </div>
+                <div>
+                    <p class="label">LOCATION</p>
+                    <p class="value">Gedimino pr. 27<br>Vilnius, Lithuania</p>
+                </div>
+            </div>
+            <form class="form">
+                <input type="text" placeholder="NAME" required>
+                <input type="email" placeholder="EMAIL" required>
+                <input type="text" placeholder="COMPANY" required>
+                <textarea placeholder="YOUR STARTUP" required></textarea>
+                <button type="submit">SEND</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2030 FIRSTPICK VC</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
